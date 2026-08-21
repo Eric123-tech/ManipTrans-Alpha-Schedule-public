@@ -7,7 +7,7 @@ privileged residual and reference latent as the policy becomes reliable, leaving
 ## Framework
 
 <p align="center">
-  <img src="media/framework.jpg" alt="ManipTrans alpha schedule framework" width="95%">
+  <img src="media/framework.png" alt="ManipTrans alpha schedule framework" width="95%">
 </p>
 
 
